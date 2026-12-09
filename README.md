@@ -1,4 +1,4 @@
-![DIAL — Dialogue-Informed Agentic Loop](./DIAL_BANNER.jpeg)
+![](./DIAL_BANNER.jpeg)
 
 # DIAL — Dialogue-Informed Agentic Loop
 
