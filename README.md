@@ -1,7 +1,5 @@
 ![](./DIAL_BANNER.jpeg)
 
-# DIAL — Dialogue-Informed Agentic Loop
-
 **DIAL (Dialogue-Informed Agentic Loop)** is a human-in-the-loop research workflow where recorded, transcribed discussions steer multi-agent AI systems. Researchers pool source files, talk through ideas to guide drafting, and iterate via line-referenced verbal critiques and AI revisions until the paper is ready to publish.
 
 > **Note:** This repository serves as a platform for sharing and demonstrating the concept of dialogue-guided report generation—it is not meant to be *the* definitive or canonical implementation of DIAL. The approach is general and can take many shapes depending on your team, tools, and domain.
