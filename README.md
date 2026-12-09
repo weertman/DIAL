@@ -14,7 +14,7 @@
 * **Voice-Driven Ideation:** Researchers hold unhurried, purposeful conversations recorded with per-user audio tracks (e.g., via Discord) and transcribed via speech-to-text (STT). Agentic workflows combine the transcripts, and researchers optionally add written addendums.
 * **Multi-Agent Drafting:** Specialized models split the heavy lifting—such as Claude for coordination, analysis, and writing, and Gemini subagents for search, summarization, and critique—to generate a full draft. A human prompts the report into existence using best practices, and the draft is distributed to the research team for review.
 * **Line-Referenced Critique Loop:** Humans review the draft in recorded critique sessions, referencing specific line numbers for agentic interpretability. The resulting STT transcripts drive iterative AI rewrites—guided by a human prompter using best practices—until the authors are satisfied.
-* **Packaging & Release:** Agents handle final formatting and preparation for open distribution (e.g., arXiv).
+* **Packaging & Release:** Agents handle final formatting and preparation for open distribution (e.g., arXiv). Packaged with the final report is the whole generation process, the data pool files, the STT transcripts, the session logs of the creating agents. This is to improve transparency outside researchers to interrogate the process of generation.
 * **Validation:** Benchmark human+AI papers against pure-AI outputs using domain-expert human reviewers.
 
 ---
