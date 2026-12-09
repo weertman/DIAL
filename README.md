@@ -1,23 +1,45 @@
-# DIAL
-DIAL (Dialogue-Informed Agentic Loop) is a human-in-the-loop research workflow where recorded, transcribed discussions steer multi-agent AI systems. Researchers pool source files, talk through ideas to guide drafting, and iterate via line-referenced verbal critiques and AI revisions until the paper is ready to publish.
+# DIAL — Dialogue-Informed Agentic Loop
 
-TODO for this repo
+**DIAL (Dialogue-Informed Agentic Loop)** is a human-in-the-loop research workflow where recorded, transcribed discussions steer multi-agent AI systems. Researchers pool source files, talk through ideas to guide drafting, and iterate via line-referenced verbal critiques and AI revisions until the paper is ready to publish.
 
-this repo will contain..
+> **Note:** This repository serves as a platform for sharing and demonstrating the concept of dialogue-guided report generation—it is not meant to be *the* definitive or canonical implementation of DIAL. The approach is general and can take many shapes depending on your team, tools, and domain.
 
-the data pile examples
-audio STT transcripts
-ai generated reports (report generated from best practices + after refinement)
-ai generated session logs (what the human user would see + user prompts to generate reports)
+---
 
-code by which the audio is turned into text, but not the raw audio files
-no sensitive information (e.g., student names, important codes like api keys, personal information of authors)
+## Core Workflow
 
-* **Core concept:** **DIAL** (**D**ialogue-**I**nformed **A**gentic **L**oop) uses recorded human conversation—rather than manual drafting or unsupervised automation—to steer multi-agent AI systems from raw research materials to a finished paper.
-* **Information pooling:** AI gathers, extracts, and summarizes raw inputs (files, emails, GitHub repos, PDFs) into a shared, queryable pool.
-* **Pre-discussion briefing:** Multi-agent creator-critic loops produce a concise human-facing brief so collaborators enter discussions aligned on the same evidence.
-* **Voice-driven ideation:** Researchers hold unhurried, purposeful conversations recorded with per-user audio tracks (e.g., via Discord) and transcribed via speech-to-text (STT).
-* **Multi-agent drafting:** Specialized models split the heavy lifting—such as Claude for coordination, analysis, and writing, and Gemini subagents for search, summarization, and critique—to generate a full draft.
-* **Line-referenced critique loop:** Humans review the draft in recorded critique sessions, referencing specific line numbers for agentic interpretability; transcripts drive iterative AI rewrites until the authors are satisfied.
-* **Packaging & release:** Agents handle final formatting and preparation for open distribution (e.g., arXiv).
+* **Core Concept:** DIAL uses recorded human conversation—rather than manual drafting or unsupervised automation—to steer multi-agent AI systems from raw research materials to a finished paper.
+* **Information Pooling:** AI gathers, extracts, and summarizes raw inputs (files, emails, GitHub repos, PDFs) into a shared, queryable pool.
+* **Pre-Discussion Briefing:** Multi-agent creator-critic loops produce a concise human-facing brief so collaborators enter discussions aligned on the same evidence. A human prompts this report into existence using best practices, and it is disseminated to the dialogue team prior to meeting so everyone has time to review it.
+* **Voice-Driven Ideation:** Researchers hold unhurried, purposeful conversations recorded with per-user audio tracks (e.g., via Discord) and transcribed via speech-to-text (STT). Agentic workflows combine the transcripts, and researchers optionally add written addendums.
+* **Multi-Agent Drafting:** Specialized models split the heavy lifting—such as Claude for coordination, analysis, and writing, and Gemini subagents for search, summarization, and critique—to generate a full draft. A human prompts the report into existence using best practices, and the draft is distributed to the research team for review.
+* **Line-Referenced Critique Loop:** Humans review the draft in recorded critique sessions, referencing specific line numbers for agentic interpretability. The resulting STT transcripts drive iterative AI rewrites—guided by a human prompter using best practices—until the authors are satisfied.
+* **Packaging & Release:** Agents handle final formatting and preparation for open distribution (e.g., arXiv).
 * **Validation:** Benchmark human+AI papers against pure-AI outputs using domain-expert human reviewers.
+
+---
+
+## Repository Contents
+
+This repository will include:
+
+* **Data Pile Examples:** Sample pooled source materials used to seed the workflow.
+* **Audio STT Transcripts:** Combined, speaker-attributed speech-to-text transcripts (plus optional written addendums).
+* **AI-Generated Reports:** Drafts generated using best practices, alongside post-critique refined versions.
+* **AI-Generated Session Logs:** Full logs of what the human user sees, including the prompts used to generate and revise reports.
+* **Audio-to-Text Code:** Scripts and pipelines used to convert per-user audio into text.
+
+### Privacy & Exclusions
+
+* **No raw audio files** are stored in this repository.
+* **No sensitive information** is included (e.g., student names, API keys, credentials, or personal information of authors).
+
+---
+
+## TODO
+
+- [ ] Add example data pile
+- [ ] Add audio-to-text (STT) processing scripts
+- [ ] Upload anonymized STT transcripts
+- [ ] Add initial and refined AI-generated reports
+- [ ] Add human-facing AI session logs and prompts
