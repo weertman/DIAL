@@ -1,45 +1,52 @@
 ![](./DIAL_BANNER.jpeg)
 
-**DIAL (Dialogue-Informed Agentic Loop)** is a human-in-the-loop research workflow where recorded, transcribed discussions steer multi-agent AI systems. Researchers pool source files, talk through ideas to guide drafting, and iterate via line-referenced verbal critiques and AI revisions until the paper is ready to publish.
+**DIAL (Dialogue-Informed Agentic Loop)** is a protocol for writing a research report with AI agents. Recorded discussion among the researchers steers the agents, in place of manual drafting or unsupervised automation. This repository packages the protocol as a skill: instructions an AI coding agent follows inside an existing project.
 
-> **Note:** This repository serves as a platform for sharing and demonstrating the concept of dialogue-guided report generation—it is not meant to be *the* definitive or canonical implementation of DIAL. The approach is general and can take many shapes depending on your team, tools, and domain.
+> This is one way to do dialogue-guided report writing, not the definitive one. Adapt it to your team, tools and field.
 
----
+## How a project goes
 
-## Core Workflow
+1. **Manifest.** The agent scans your project, asks which material is current, and writes an index of what counts as a source.
+2. **Thesis.** The agent writes one long document covering everything in the manifest. You read it and record a discussion of it. It is written once; errors are corrected in the report.
+3. **Scope.** From that discussion the agent writes down what the report will claim and include. You confirm it.
+4. **Report.** The agent drafts the report. You read each version and record a discussion of it, citing line and figure numbers, and the agent revises from the transcript. This repeats until you say the report is finished.
+5. **Release.** The agent prepares `dial/` for publication with your project.
 
-- **Core Concept:** DIAL uses recorded human conversation—rather than manual drafting or unsupervised automation—to steer multi-agent AI systems from raw research materials to a finished paper.
-- **Information Pooling:** Humans and AI collaborate to gather, extract, and summarize raw inputs (files, emails, GitHub repos, PDFs) into a shared, queryable data pool.
-- **Pre-Discussion Briefing:** Guided by a human prompter using best practices, multi-agent creator-critic loops produce a comprehensive, thesis-scale analytical report of the data pool. This report is disseminated to the dialogue team prior to meeting so collaborators have time to review it and enter discussions aligned on the same evidence.
-- **Voice-Driven Ideation (Round 1 Discussion):** Researchers hold unhurried, purposeful conversations interrogating the analytical report, recorded with per-user audio tracks (e.g., via Discord) and transcribed via speech-to-text (STT). Agentic workflows combine the transcripts, and researchers optionally add written addendums.
-- **Multi-Agent Drafting:** Specialized models split the heavy lifting—such as Claude for coordination, analysis, and writing, and Gemini subagents for search, summarization, and critique—to synthesize the report and audio transcripts into a full draft that reduces complexity. A human prompts the draft into existence using best practices, and it is distributed to the research team for review.
-- **Line-Referenced Critique Loop:** Humans review the draft in recorded critique sessions, referencing specific line and figure numbers for agentic interpretability. The resulting STT transcripts and human prompts drive iterative AI rewrites—designed to further reduce complexity, improve human interpretability, and sharpen agent understanding of the data—until the authors are satisfied.
-- **Transparent Packaging & Release:** Agents handle final formatting and preparation for open distribution (e.g., arXiv). Bundled with the final report is the complete generation record—data pool files, STT transcripts, and agent session logs—to maximize transparency and allow outside researchers to interrogate and audit the generation process.
-- **Validation:** Benchmark human+AI papers against pure-AI outputs using domain-expert human reviewers.
+Optionally, the finished report is compared blind against one written without the discussions.
 
----
+## What to expect
 
-## Repository Contents
+- Discussions are recorded because people say reasons, doubts and caveats aloud that they leave out when typing.
+- It is slow by intent. You read each document, then talk it through at length, alone or with co-authors. A project takes several sittings over days or weeks.
+- You need a way to record a discussion and get a transcript with speaker names. One recorded track per speaker works best; one person thinking aloud is enough.
+- After each discussion the agent lists the decisions it heard and changes nothing until you confirm them. A one-line reply will do.
+- Separate agents check every document against its sources and your decisions before you see it. You remain responsible for what the report says.
+- The record is published with your project: manifest, thesis, every report version you discussed, transcripts and decision logs. Everyone recorded agrees to this first.
 
-This repository will include:
+The agent's instructions are in [SKILL.md](SKILL.md) and [docs/](docs/).
 
-- **Data Pile Examples:** Sample pooled source materials used to seed the workflow.
-- **Audio STT Transcripts:** Combined, speaker-attributed speech-to-text transcripts (plus optional written addendums).
-- **AI-Generated Reports:** Drafts generated using best practices, alongside post-critique refined versions.
-- **AI-Generated Session Logs:** Full logs of what the human user sees, including the prompts used to generate and revise reports.
-- **Audio-to-Text Code:** Scripts and pipelines used to convert per-user audio into text.
+## Install
 
-### Privacy & Exclusions
+Copy or clone this folder to wherever your agent loads skills, for example:
 
-- **No raw audio files** are stored in this repository.
-- **No sensitive information** is included (e.g., student names, API keys, credentials, or personal information of authors).
+```bash
+git clone https://github.com/weertman/DIAL.git ~/.claude/skills/dial
+```
 
----
+Then open your project and ask the agent to start DIAL on it. Everything DIAL writes goes into a `dial/` folder; your own files are not moved.
 
-## TODO
+## Optional skills
 
-- [ ] Add example data pile
-- [ ] Add audio-to-text (STT) processing scripts
-- [ ] Upload anonymized STT transcripts
-- [ ] Add initial and refined AI-generated reports
-- [ ] Add human-facing AI session logs and prompts
+DIAL uses whatever tools the agent has. These are worth installing if you write papers:
+
+- Figures: [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers)
+- LaTeX: [ndpvt-web/latex-document-skill](https://github.com/ndpvt-web/latex-document-skill)
+- Writing and citation checks: [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)
+- Checking a paper against its code: [claesbackman/AI-research-feedback](https://github.com/claesbackman/AI-research-feedback)
+- Field-specific methods: [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
+
+## Status
+
+- The protocol has not yet been run from start to finish on a real project.
+- The banner shows an earlier version of the stages.
+- Still to add: a worked example with its manifest, thesis, transcripts, decision logs, report versions and session logs, with names removed and no raw audio.

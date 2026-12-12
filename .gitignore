@@ -1,0 +1,18 @@
+# Raw recordings stay out of version control (see SKILL.md)
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.opus
+*.aac
+
+# LaTeX build intermediates
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+.DS_Store
