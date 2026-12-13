@@ -1,25 +1,22 @@
-# How we plan to evaluate DIAL
+# DIAL paper pairs
 
-Can researchers spend less time producing a report without losing scientific rigor or control over what it says? Can another scientist reconstruct both a result and the reasoning behind it?
+What does scientific dialogue add to a paper written by AI agents? We’re collecting pairs of papers so readers can compare them side by side. You don’t need to recruit reviewers or pick a winner.
 
-This is a **research plan**, not a claim that DIAL works. [Browse evaluation results](results/README.md) · [Contribute a result](results/README.md#contribute-a-result)
+## What counts as a pair?
 
-## What we will measure
+Start both papers from the **same research question and source materials**. Write them independently:
 
-| Question | Test |
-|---|---|
-| Does DIAL save work? | Compare with conventional writing and ordinary AI assistance. Count everyone's active minutes from setup through approval, including reading, discussion and correcting mistakes. Record perceived workload, elapsed time and compute cost separately. |
-| Does the science hold up? | Ask independent subject experts to check anonymized reports in random order against the evidence. Score factual errors, unsupported claims and missing caveats separately from clarity. |
-| Whose judgment survives? | Before reading the first thesis, researchers privately note key findings, alternatives and concerns. Trace these through thesis corrections, discussions and drafts. Distinguish deliberate changes of mind from lost context or invented agreement. |
-| Does speaking help? | Compare spoken and written feedback on comparable tasks with the same time and revision budgets. Separately, compare decisions extracted from automatic and human-checked transcripts of the same discussion. |
-| How much must we share? | Give different readers the same report, data and methods, with or without approved decision notes. Can they independently recompute a result and explain a consequential choice? Test whether authorized draft histories or transcripts add anything. |
+- **Agents alone:** agents draft, check and revise without scientific feedback from the researchers.
+- **Agents + researchers (DIAL):** researchers correct the research record and discuss what to report and how to revise it.
 
-## How we will test it
+Reconstructions of older studies are welcome. Give both workflows the underlying materials, not the published paper. Keep DIAL corrections and discussions out of the agents-only run.
 
-Start with one real report and record where each loop catches or introduces errors. In parallel, build repeatable tests for withdrawn suggestions, contradictory evidence, interrupted speech, missed approvals and private material. Passing a scripted case does not establish that a workflow helps researchers.
+## Submit a pair
 
-Next, pilot across projects. For a controlled study, preregister the comparisons, the time saving that would matter and the largest acceptable loss in scientific quality. Randomize comparable projects or teams to workflows. Freeze the starting evidence and match tools where possible.
+[Open a prefilled GitHub issue](https://github.com/weertman/DIAL/issues/new?title=Paper%20pair%3A%20&body=Study%20and%20shared%20starting%20materials%20%28one%20sentence%29%3A%20%0A%0AAgents%20alone%3A%20%0A%0AAgents%20%2B%20researchers%20%28DIAL%29%3A%20) with **two labeled paper links and one sentence** describing the study and what both workflows started with.
 
-To test thesis review, give one agent the first thesis and another the corrected version. Have each draft independently from the same sources. To test later dialogue, start both workflows from the same approved thesis.
+Issues are public. Share only papers you have permission to make public. No data, transcripts, or evaluation report required.
 
-Finally, ask independent teams to try DIAL using only the published instructions. Record unfinished attempts and negative findings alongside successes.
+## Collection
+
+We’ll list each study here with links to both papers. No pairs posted yet.

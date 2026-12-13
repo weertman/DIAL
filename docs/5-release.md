@@ -10,10 +10,6 @@
 
 **Stop.** Identify what is ready, what is withheld and what still needs permission. Do not upload, publish or change repository visibility without a separate explicit instruction.
 
-## Optional: evaluate DIAL
+## Optional: contribute a paper pair
 
-See the [evaluation plan](../evaluation/README.md) before starting. If you have permission to share a summary, you can [contribute a result](../evaluation/results/README.md#contribute-a-result).
-
-Decide what you want to learn before starting. For a comparison with autonomous drafting, freeze the pre-discussion inputs, including the manifest and approved thesis. Give the other writer only those materials and the same brief. Do not leak later analyses or decisions through updated files. Match tools and review opportunities where possible, and record human time and extra analyses.
-
-Have subject experts compare anonymized reports in random order against the evidence. Ask about factual errors, omitted caveats and clarity separately. This compares whole workflows. To test speech itself, compare spoken with written feedback under comparable time and revision budgets. To test transparency, ask a reader to reconstruct one result and one decision from the export alone.
+If agents also wrote an independent paper from the same starting materials without researcher feedback, you can [submit the pair](../evaluation/README.md#submit-a-pair) once both papers are approved for public sharing.

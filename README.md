@@ -64,10 +64,10 @@ Use the tools your team already trusts. No particular model, discipline, typeset
 
 Already have a transcript? Go straight to the [discussion guide](docs/discussion.md). No additional skills are required.
 
-## Evaluation and results
+## Paper pairs
 
-DIAL is experimental. We want to know whether dialogue saves researchers time without compromising scientific rigor, whether their decisions survive revision and how much readers need to reconstruct a result and its rationale.
+DIAL is experimental. We’re collecting two papers from the same research materials: one written by agents alone and one by agents working with researchers through DIAL. Reconstructions of older studies are welcome.
 
-[Read the evaluation plan](evaluation/README.md) · [Browse results](evaluation/results/README.md) · [Contribute a result](evaluation/results/README.md#contribute-a-result)
+[Browse paper pairs](evaluation/README.md#collection) · [Submit a pair](evaluation/README.md#submit-a-pair)
 
 [Apache License 2.0](LICENSE)
