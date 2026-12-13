@@ -1,17 +1,18 @@
-# 2. Thesis
+# 2. Thesis · Is this a fair record of the work?
 
-The thesis shows the researchers everything the project holds, so they can decide what the report should be.
+**Needs:** a confirmed [manifest](1-manifest.md). The thesis is a working synthesis of the project, not a proposed paper. Its audience is the people who know the work well enough to spot what you missed.
 
-**Needs:** a confirmed `dial/manifest.md`.
+## Revise with the lead
 
-**Do**
+1. **Assemble.** Cover each included analysis or body of evidence. Describe what was done, what was found, where to check it and what remains uncertain. Include controls, negative results, competing explanations and abandoned approaches unless excluded. Put detail in appendices. Flag missing context instead of filling it in.
+2. **Check.** Link results to specific sources and versions. Distinguish values read from outputs from those independently reproduced. Rerun only authorized analyses without altering the originals. Run the [critics](critics.md). End with a short list of gaps and questions.
+3. **Hand over.** Give the lead the checked version and ask: **“What have I missed or misunderstood? Is this version accurate and complete enough to guide the discussion?”** Stop. The lead can respond in writing, by talking to the agent or by marking up the document. No formal meeting or transcript is needed here.
+4. **Revise.** Record material corrections and why they were made. If new sources surface, update and confirm the manifest. Save the next version, recheck it, show what changed and ask again. A correction request is not approval of the unseen revision.
 
-1. Write one section for each analysis or body of evidence in the manifest: what was done, the results with their numbers, a figure or table where one exists, the source of each, and known problems. Keep a section to about a page and put further detail in appendices.
-2. Take values from existing outputs. Rerun an analysis only if it takes minutes and writes nothing outside `dial/`, and say which values you did not re-verify.
-3. Include controls, alternatives and abandoned directions unless the manifest excludes them. Do not select; the researchers do that in the discussion.
-4. End with a numbered list of open questions and weak points. It is the agenda for the discussion.
-5. Run the critics (`docs/critics.md`) and fix what they find.
+## End the loop
 
-**Produces:** `dial/thesis/` holding `thesis.pdf`, its editable files and `critic_notes.md`.
+Proceed only when the lead explicitly approves a specific version for discussion and factual blockers are resolved. A good first version can pass immediately. Acknowledged uncertainties can remain. Approval means the record is adequate for deliberation, not that everyone agrees on the interpretation.
 
-**Stop** and give `thesis.pdf` to the researchers. Do not edit it after that: errors found later go in the decision log and are corrected in the report. When the transcript arrives, go to `docs/3-scope.md`.
+Preserve that reading copy, its sources and its review unchanged. Ask everyone to read it before the [recorded discussion](discussion.md). **Wait for that discussion before proposing [scope](3-scope.md).**
+
+If an error surfaces later, attach an erratum to the version people read. If it could change a decision, pause affected work, correct and recheck the record in a new version, obtain approval and revisit the affected decisions with the researchers. Keep the original discussion linked to the original version.

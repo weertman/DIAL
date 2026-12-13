@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="title desc">
+  <title id="title">The two loops of DIAL</title>
+  <desc id="desc">The lead and agent correct the research record until it is ready for discussion. The researchers then discuss, decide and revise the report with the agent.</desc>
+  <rect width="1000" height="310" rx="18" fill="#f7f5ee"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path stroke="#11716a" d="M257 40 H340 A115 115 0 0 1 340 270 H150 A115 115 0 0 1 150 40 H240"/>
+    <path stroke="#34558a" d="M767 40 H850 A115 115 0 0 1 850 270 H660 A115 115 0 0 1 660 40 H750"/>
+    <path stroke="#283e48" d="M468 155 H527"/>
+  </g>
+  <path fill="#11716a" d="M235 29 L255 40 235 51Z"/>
+  <path fill="#34558a" d="M745 29 L765 40 745 51Z"/>
+  <path fill="#283e48" d="M518 144 L538 155 518 166Z"/>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <g font-weight="bold" font-size="19" letter-spacing="3">
+      <text x="245" y="102" fill="#11716a">01 / THESIS</text>
+      <text x="755" y="102" fill="#34558a">02 / REPORT</text>
+    </g>
+    <g font-family="Georgia, 'Liberation Serif', serif" font-size="38" fill="#172f39">
+      <text x="245" y="164">What did we miss?</text>
+      <text x="755" y="164">What can we say?</text>
+    </g>
+    <g font-size="23" fill="#324b54">
+      <text x="245" y="212">Review · Correct · Confirm</text>
+      <text x="755" y="212">Discuss · Decide · Revise</text>
+    </g>
+  </g>
+</svg>

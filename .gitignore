@@ -1,4 +1,4 @@
-# Raw recordings stay out of version control (see SKILL.md)
+# Applies only to this skill repository, not to projects using DIAL.
 *.wav
 *.m4a
 *.mp3

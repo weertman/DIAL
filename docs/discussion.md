@@ -1,53 +1,37 @@
-# Discussion
+# Discussion · What did the researchers decide?
 
-A discussion is the researchers talking about one document after they have read it: one person thinking aloud, or several on a call. Expect it to be long.
+This guide is for the approved thesis and each report round. A researcher thinking aloud can run DIAL alone. The lead's earlier [thesis corrections](2-thesis.md) are informal and separate.
 
-## Recording
+## Before recording
 
-The transcript needs timestamps and speaker names. A recording that mixes several voices cannot be separated reliably afterwards, so agree the method before the first discussion:
+Agree with each participant on recording, who can access it, how and where it will be transcribed and processed (including AI services), retention and intended sharing. Record their choices privately. **Do not record or process without the relevant permission.** If permission is missing, pause and agree on an acceptable arrangement. For an existing transcript, check permission to use it before reading it.
 
-- **One track per speaker**, recorded by the call platform or by each person. Preferred: attribution is exact.
-- **One mixed recording**, from a room microphone or the platform's own transcript. Software separates the speakers; ask the researchers to check the names.
+Ask everyone to read the same version. Invite them to cite sections, figures and lines aloud, and to explain *why* they want a change. Separate tracks help with attribution. For mixed audio, verify speaker names and uncertain passages with participants. Never guess who authorized a change.
 
-Ask speakers to name the page, line, figure or section they are talking about. Everyone recorded should know that they are being recorded and that the transcript will be published.
+## Keep the context
 
-Written comments can add to a discussion but do not replace it. Save them as `notes.md` beside the transcript, with author and date, and log them the same way. Log instructions typed to you in the same decision log, with the date.
+Use a speaker-labelled transcript with timestamps when available. Identify the document version and give each meeting a date or session label so a timestamp is unambiguous. Store only what retention permissions allow. A transcript can be used temporarily to produce a durable, approved summary. Keep raw audio separate from the project and its version history. Honor removal requests across derived records.
 
-## Transcript
+Written comments can supplement the discussion. Identify their author, date and target version. Read the whole discussion before extracting decisions: people try out ideas, disagree and change their minds.
 
-Save it as `transcript.md` in the folder of the document discussed, one turn per paragraph. Remove only what a speaker asks to strike, and mark each removal. If the same document is discussed again, append under a dated heading.
+## Propose `decisions.md`
 
-```text
-[00:14:02] Alice: The variance in Figure 2 looks wrong.
-
-[00:14:09] Bob: The outlier is the third site.
-```
-
-## Decision log
-
-Read the whole transcript before writing. People propose things and drop them later; what counts is where they ended up.
-
-Write `decisions.md` in the same folder:
+Record the outcome and reason in plain language. Include enough of a pointer to find the relevant turn if retained. Use quotations only where permitted; paraphrases are fine. For example:
 
 ```markdown
-# Decisions: report_v1
-
+# Report v1 · discussion A
 Confirmed: pending
 
 ## Settled
-- [00:14:22] Alice: "Drop the tank B trials, the sensor drifted."
-  - Change (cut): remove Figure 3; move `data/tank_b/` to Excluded in the manifest.
-- [00:31:05] Bob: "The threshold result needs the caveat about site 3."
-  - Change (add): state the caveat at line 212.
+- D1 · A 00:14:22 · Figure 2. Keep both sites. The faulty sensor was
+  used in the pilot, not the main survey. Add the pilot exclusion to
+  the caption after checking the field notes.
 
 ## Open
-- [00:52:40] Alice and Bob disagree on whether the site effect is real.
-  - Alice: it survives the sensitivity check. Bob: the check used the same sites.
+- A 00:31:05 · Line 80. Bo proposes a causal explanation. Alice says
+  site assignment was not random. Keep the descriptive wording for now.
 ```
 
-- Each settled item gives the timestamp, the speaker, their words, the change it calls for, and whether it cuts or adds. An addition needs someone to have asked for it.
-- Record the reasons and caveats the researchers gave, not only their instructions.
-- Do not resolve a disagreement. Put both positions under Open, leave the document unchanged on that point, and carry the item into the next log until it is settled.
-- For the thesis, list errors the researchers found under a third heading, Errata.
+Distinguish proposals from final requests. Keep reasons, caveats, withdrawals that explain the outcome, contrary views and any thesis errors. Do not invent consensus. Leave disputed points unchanged unless doing so would perpetuate a factual error; then [flag the conflict](critics.md) rather than choosing a side.
 
-Then stop. Change nothing until the researchers have read the log, corrected it if needed, and confirmed it. After that, apply the changes. Where a decision affects the manifest or the scope, update that file in place and add a dated line naming the decision.
+**Stop for confirmation.** For the thesis, include the proposed [scope](3-scope.md) in this handoff. Correct the log as needed. Only then apply confirmed decisions. Link each material change to its decision, update affected records and carry open questions forward. A later discussion needs a fresh confirmation; never append new instructions under an old approval.

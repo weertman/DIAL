@@ -1,43 +1,69 @@
-![](./DIAL_BANNER.jpeg)
+# DIAL · Dialogue-Informed Agentic Loop
 
-**DIAL (Dialogue-Informed Agentic Loop)** is a protocol for writing a research report with AI agents. Recorded discussion among the researchers steers the agents, in place of manual drafting or unsupervised automation. This repository packages the protocol as a skill: instructions an AI coding agent follows inside an existing project.
+**Write a research report by talking through the work.** You read, question the evidence and decide what the report should say. AI agents assemble the research record, draft the text, check it against the sources and carry your decisions into the next version.
 
-> This is one way to do dialogue-guided report writing, not the definitive one. Adapt it to your team, tools and field.
+DIAL has two aims: **reduce the work of writing without giving up scientific rigor**, and **help readers reproduce results and understand why the authors reported them**. You choose how much of that record to share.
 
-## How a project goes
+[Try the skill](#get-started) · [Follow a worked example](docs/example.md) · [Read the agent instructions](SKILL.md)
 
-1. **Manifest.** The agent scans your project, asks which material is current, and writes an index of what counts as a source.
-2. **Thesis.** The agent writes one long document covering everything in the manifest. You read it and record a discussion of it. It is written once; errors are corrected in the report.
-3. **Scope.** From that discussion the agent writes down what the report will claim and include. You confirm it.
-4. **Report.** The agent drafts the report. You read each version and record a discussion of it, citing line and figure numbers, and the agent revises from the transcript. This repeats until you say the report is finished.
-5. **Release.** The agent prepares `dial/` for publication with your project.
+![Two loops. First, the lead reviews and corrects the thesis until it is ready for discussion. Then researchers discuss the evidence and confirm decisions as agents draft, check and revise the report.](docs/two-loops.svg)
 
-Optionally, the finished report is compared blind against one written without the discussions.
+## What a conversation changes
 
-## What to expect
+> **Researcher:** “The count doubled. Can we say there were twice as many animals?”
+>
+> **Colleague:** “We also spent twice as long looking.”
+>
+> **Researcher:** “Right. Show the counts and the effort together. Leave abundance open.”
 
-- Discussions are recorded because people say reasons, doubts and caveats aloud that they leave out when typing.
-- It is slow by intent. You read each document, then talk it through at length, alone or with co-authors. A project takes several sittings over days or weeks.
-- You need a way to record a discussion and get a transcript with speaker names. One recorded track per speaker works best; one person thinking aloud is enough.
-- After each discussion the agent lists the decisions it heard and changes nothing until you confirm them. A one-line reply will do.
-- Separate agents check every document against its sources and your decisions before you see it. You remain responsible for what the report says.
-- The record is published with your project: manifest, thesis, every report version you discussed, transcripts and decision logs. Everyone recorded agrees to this first.
+The researchers agree to show search effort, then ask for hourly rates during review. The agent checks the field log. The revised report reads:
 
-The agent's instructions are in [SKILL.md](SKILL.md) and [docs/](docs/).
+> Observers recorded 12 sightings in 30 minutes on the first visit and 24 in 60 minutes on the second. Both visits yielded 24 sightings per hour.
 
-## Install
+A reader can check the calculation against the field log. A decision note explains why the authors stopped short of a claim about abundance. The conversation itself can stay private. [Follow this fictional example from source to release →](docs/example.md)
 
-Copy or clone this folder to wherever your agent loads skills, for example:
+## How a project runs
+
+1. **[Manifest](docs/1-manifest.md).** Agree on what the agent may read, which sources count, who confirms decisions and what you intend to share.
+2. **[Thesis](docs/2-thesis.md).** The agent writes a broad account of the project, including dead ends, contradictory results and open questions. The person running DIAL corrects missing context with the agent until they approve a version for discussion. This is a research record, not a degree thesis. No meeting is needed for these corrections.
+3. **[Scope](docs/3-scope.md).** Everyone reads the approved thesis. Record a discussion, alone or with colleagues. The agent proposes what to include, what to leave out and why. You confirm the decisions and the plan.
+4. **[Report](docs/4-report.md).** Read a checked draft and talk through it, citing lines, figures or sections. Confirm the agent's account of what you decided before it revises. Repeat until you approve the final report.
+5. **[Release](docs/5-release.md).** Prepare a separate package for each audience, or keep the work private. Review exactly what will be shared.
+
+People change their minds mid-conversation. The [discussion guide](docs/discussion.md) tells the agent how to handle withdrawn suggestions and unresolved disagreements. The [review guide](docs/critics.md) tells it when to stop: a factual contradiction must be resolved before release, even if the authors like the prose.
+
+## How much should you share?
+
+A transcript preserves context a summary may miss. It may also contain things someone would never put in a paper. Decide what fits your project. You might publish the report, methods and data; add a record of decisions and caveats; or include drafts, reviews, transcripts and agent sessions where appropriate. Different audiences can receive different materials.
+
+**Agree before recording or processing. Approve again before sharing.** A private discussion can inform a public decision note without anyone being quoted. Keep the working record private unless you have agreed otherwise.
+
+## Get started
+
+DIAL is a **skill**: a set of instructions an AI agent follows inside an existing research project. It is not a recording app or a hosted service. You need an agent that can work with files and a way to record and transcribe a discussion with permission. One person thinking aloud is enough.
+
+Copy the whole skill folder into your agent's skills directory. For example, with Claude Code:
 
 ```bash
 git clone https://github.com/weertman/DIAL.git ~/.claude/skills/dial
 ```
 
-Then open your project and ask the agent to start DIAL on it. Everything DIAL writes goes into a `dial/` folder; your own files are not moved.
+Or point a file-capable agent at [SKILL.md](SKILL.md) with the `docs/` folder beside it. Open your research project and try:
 
-## Optional skills
+> Start DIAL. Ask me where you may work and what must stay private. Help me identify the sources and stop when the manifest is ready for review.
 
-DIAL uses whatever tools the agent has. These are worth installing if you write papers:
+To pick up later:
+
+> Resume DIAL. Show me the last confirmed version, any unresolved questions and what you need from me next.
+
+Use the tools your team already trusts. No particular model, discipline, typesetting system or version-control system is required. You still need time to read the material and check the science.
+
+## Status
+
+DIAL is an experimental protocol. The example illustrates the method, not evidence that it saves time or improves papers. A complete, shareable real-project demonstration and a comparative evaluation are still needed. See [how to evaluate a pilot](docs/5-release.md#optional-evaluate-dial).
+
+<details>
+<summary>Optional tools and related projects</summary>
 
 - Figures: [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers)
 - LaTeX: [ndpvt-web/latex-document-skill](https://github.com/ndpvt-web/latex-document-skill)
@@ -45,8 +71,6 @@ DIAL uses whatever tools the agent has. These are worth installing if you write 
 - Checking a paper against its code: [claesbackman/AI-research-feedback](https://github.com/claesbackman/AI-research-feedback)
 - Field-specific methods: [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 
-## Status
+</details>
 
-- The protocol has not yet been run from start to finish on a real project.
-- The banner shows an earlier version of the stages.
-- Still to add: a worked example with its manifest, thesis, transcripts, decision logs, report versions and session logs, with names removed and no raw audio.
+[Apache License 2.0](LICENSE)

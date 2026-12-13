@@ -1,19 +1,26 @@
-# Critics
+# Critics · Does the document hold up?
 
-Critics check a document before the researchers read it.
+Before handing over a thesis or report, ask reviewers who did not see the drafting to check the reading copy against the permitted sources, manifest, relevant corrections, confirmed decisions and scope. Use fresh agents or sessions when available and authorized. If independent review is unavailable, say so, perform a separate check from the files and ask a researcher to verify the evidence. Do not label self-review independent.
 
-Give each critic only the document, the manifest and the sources it lists, the scope, and the confirmed decision logs. Use a subagent or a new session so that it has not seen the drafting. If you have neither, check from the files alone, say so in `critic_notes.md`, and ask the researchers to spot-check the evidence.
+## Four checks
 
-Run four checks, in parallel if you can:
+- **Evidence.** Trace numbers, quotations, references, figures and tables to the actual source version. Check the surrounding claim: units, denominator, population, comparison, direction and uncertainty. Mark what could not be verified.
+- **Coverage and decisions.** Does the thesis cover the manifest, including counterevidence? Does the report reflect the confirmed scope and decisions? Have exclusions or new analyses changed the interpretation?
+- **Sceptical reader.** Identify unsupported inferences, missing alternatives, important omissions and overstated certainty.
+- **Clarity.** Inspect the rendered copy for legibility, complete captions, numbering and plain language.
 
-- **Evidence.** Every number, quotation, figure and table matches its source.
-- **Decisions.** The document does what the confirmed decision logs and the scope say, and nothing else. For the thesis, which has neither yet: everything in the manifest is covered and nothing excluded is used.
-- **Sceptical reader.** Gaps in the argument, claims stronger than the evidence, missing limitations, references that cannot be verified.
-- **Clarity.** Figures are legible, captions complete, numbering intact, wording plain.
+## Act on findings
 
-Merge the findings into `critic_notes.md` in the document's folder, each with its location in the document. Then, for each finding:
+Keep `critic_notes.md` with the version. For each finding give the location, evidence, proposed remedy and outcome.
 
-- If the fix leaves every claim saying what it said, make it and note it.
-- If the fix would change what a claim says, or the scope, correct any number to match its source but leave the claim as written, and list the finding under "Questions for the researchers" at the end of `critic_notes.md`.
+| Finding | Action |
+|---|---|
+| Factual blocker | Flag the whole disputed claim in the reading copy. Show the evidence and proposed correction together. Do not silently change the meaning or pass the document as ready. |
+| Scientific judgment | Give the researchers the alternatives and reasons. Do not settle the interpretation for them. |
+| Editorial issue | Fix it and note it if meaning is unchanged. |
 
-Check again with a fresh critic and append its findings. Stop when a pass adds only wording or questions already listed, or after three passes.
+For example, if the text says “increased from 40% to 60%” but the source shows 40% to 30%, **do not write “increased from 40% to 30%.”** Mark the direction disputed and propose “decreased from 40% to 30%” for confirmation. Check the abstract, figures and conclusions too.
+
+Known contradictions, fabricated or misattributed evidence, and material claims without support block thesis approval and report release. Ask for correction, removal or substantiating evidence. Have a fresh reviewer verify the resolution. Human approval alone cannot clear a factual blocker.
+
+Recheck changed material and affected passages. After three passes without resolution, stop attempting automatic fixes and return the outstanding issues to the researchers. A review limit is not a passing verdict.

@@ -1,20 +1,15 @@
-# 3. Scope
+# 3. Scope · What belongs in the report?
 
-The scope records what the researchers chose for the report when they discussed the thesis.
+**Needs:** the approved thesis and a [discussion](discussion.md) of that version. Do not substitute the lead's thesis corrections for this discussion.
 
-**Needs:** the transcript of the thesis discussion.
+Propose the thesis decision log and `scope.md` together. Both are pending. The log records how the researchers reached their choices; the scope is the writing plan.
 
-**Do**
+- **Claim.** What can the report say? What must it avoid claiming?
+- **Audience and format.** Venue, length, structure, figures and other constraints.
+- **Selection.** Map each thesis section, figure and table to the report, supplement or omissions. Give reasons for consequential omissions, especially contrary evidence. Do not hide evidence needed to interpret the claim.
+- **Outline.** Give the point of each section and the evidence behind it. No draft prose yet.
+- **Caveats.** Keep limitations, alternative explanations and unresolved questions visible. Distinguish prior plans from ideas prompted by seeing results. If timing is unknown, say so.
 
-1. Write the decision log for the thesis discussion (`docs/discussion.md`).
-2. In the same sitting, draft `dial/scope.md` from it. Both are proposals until confirmed. The scope has five parts:
-   - **Claim.** The central finding or argument in two or three sentences.
-   - **Venue.** Where the report is going, and its limits on length, figures and format.
-   - **Placement.** Every thesis section, figure and table assigned to the main body, the supplement, or left out, with the reason for what is left out.
-   - **Outline.** The key points of each section, in the venue's structure. No prose yet.
-   - **Caveats.** Limitations the researchers said the report must state.
-3. Where the discussion did not settle something the scope needs, list it under Questions at the end. Do not choose for them.
+Where discussion did not settle something, ask rather than choosing for the authors. Tie substantive choices to the relevant decisions. If a choice is inconsistent with the evidence, flag it now.
 
-**Produces:** `dial/thesis/decisions.md` and `dial/scope.md`.
-
-**Stop** and wait for the researchers to confirm both. Then go to `docs/4-report.md`.
+**Stop for confirmation of both documents.** A single reply may explicitly approve both. Resolve anything that prevents accurate drafting before starting the [report](4-report.md). Keep later approved scope revisions alongside the earlier ones.
