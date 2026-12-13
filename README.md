@@ -64,8 +64,10 @@ Use the tools your team already trusts. No particular model, discipline, typeset
 
 Already have a transcript? Go straight to the [discussion guide](docs/discussion.md). No additional skills are required.
 
-## Status
+## Evaluation and results
 
-DIAL is an experimental protocol. The example illustrates the method, not evidence that it saves time or improves papers. A complete, shareable real-project demonstration and a comparative evaluation are still needed. See [how to evaluate a pilot](docs/5-release.md#optional-evaluate-dial).
+DIAL is experimental. We want to know whether dialogue saves researchers time without compromising scientific rigor, whether their decisions survive revision and how much readers need to reconstruct a result and its rationale.
+
+[Read the evaluation plan](evaluation/README.md) · [Browse results](evaluation/results/README.md) · [Contribute a result](evaluation/results/README.md#contribute-a-result)
 
 [Apache License 2.0](LICENSE)
