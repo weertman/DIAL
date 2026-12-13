@@ -13,7 +13,7 @@ Reconstructions of older studies are welcome. Give both workflows the underlying
 
 ## Submit a pair
 
-[Open a prefilled GitHub issue](https://github.com/weertman/DIAL/issues/new?title=Paper%20pair%3A%20&body=Study%20and%20shared%20starting%20materials%20%28one%20sentence%29%3A%20%0A%0AAgents%20alone%3A%20%0A%0AAgents%20%2B%20researchers%20%28DIAL%29%3A%20) with **two labeled paper links and one sentence** describing the study and what both workflows started with.
+[Open a prefilled GitHub issue](https://github.com/weertman/DIAL/issues/new?title=Paper%20pair%3A%20&body=Agents%20alone%3A%20%0A%0AAgents%20%2B%20researchers%20%28DIAL%29%3A%20%0A%0ADescription%3A%0A) with **two labeled paper links and a description**.
 
 Issues are public. Share only papers you have permission to make public. No data, transcripts, or evaluation report required.
 
