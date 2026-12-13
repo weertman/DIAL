@@ -1,6 +1,6 @@
 # ![DIAL · Dialogue-Informed Agentic Loops. Five stages: Manifest, Thesis, Scope, Report and Release. Thesis and Report repeat until approved.](DIAL_BANNER.jpeg)
 
-**Write a research report by talking through the work.** You read, question the evidence and decide what the report should say. AI agents assemble the research record, draft the text, check it against the sources and carry your decisions into the next version.
+**DIAL (Dialogue-Informed Agentic Loops)** is a protocol for writing research reports by talking through the work. You read, question the evidence and decide what the report should say. AI agents assemble the research record, draft the text, check it against the sources and carry your decisions into the next version.
 
 DIAL has two aims: **reduce the work of writing without giving up scientific rigor**, and **help readers reproduce results and understand why the authors reported them**. You choose how much of that record to share.
 
