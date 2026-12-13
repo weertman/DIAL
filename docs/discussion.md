@@ -4,6 +4,8 @@ This guide is for the approved thesis and each report round. A researcher thinki
 
 ## Before recording
 
+If you need a setup, see [recording and transcription options](skills.md#record-and-transcribe-a-discussion) for solo, separate-track and mixed audio.
+
 Agree with each participant on recording, who can access it, how and where it will be transcribed and processed (including AI services), retention and intended sharing. Record their choices privately. **Do not record or process without the relevant permission.** If permission is missing, pause and agree on an acceptable arrangement. For an existing transcript, check permission to use it before reading it.
 
 Ask everyone to read the same version. Invite them to cite sections, figures and lines aloud, and to explain *why* they want a change. Separate tracks help with attribution. For mixed audio, verify speaker names and uncertain passages with participants. Never guess who authorized a change.

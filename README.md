@@ -58,19 +58,14 @@ To pick up later:
 
 Use the tools your team already trusts. No particular model, discipline, typesetting system or version-control system is required. You still need time to read the material and check the science.
 
+## Optional skills and recording tools
+
+[Browse the companion guide](docs/skills.md) for scientific skills, from literature searches and statistical checks to figures, manuscript review and reproducible releases. For dialogue, choose a workflow for [a solo recording, separate tracks or a mixed conversation](docs/skills.md#where-to-start).
+
+Already have a transcript? Go straight to the [discussion guide](docs/discussion.md). No additional skills are required.
+
 ## Status
 
 DIAL is an experimental protocol. The example illustrates the method, not evidence that it saves time or improves papers. A complete, shareable real-project demonstration and a comparative evaluation are still needed. See [how to evaluate a pilot](docs/5-release.md#optional-evaluate-dial).
-
-<details>
-<summary>Optional tools and related projects</summary>
-
-- Figures: [ChenLiu-1996/figures4papers](https://github.com/ChenLiu-1996/figures4papers)
-- LaTeX: [ndpvt-web/latex-document-skill](https://github.com/ndpvt-web/latex-document-skill)
-- Writing and citation checks: [KalarisLabs/research-agent-skills](https://github.com/KalarisLabs/research-agent-skills)
-- Checking a paper against its code: [claesbackman/AI-research-feedback](https://github.com/claesbackman/AI-research-feedback)
-- Field-specific methods: [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
-
-</details>
 
 [Apache License 2.0](LICENSE)
