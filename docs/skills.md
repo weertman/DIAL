@@ -9,6 +9,7 @@ Start with the job your team needs help with. **DIAL does not require any of the
 | A solo voice note | [Local Whisper][openai-whisper] | A timestamped transcript tied to the version you read |
 | One synchronized file per person | [Transcription skill][transcription-skill] | Named tracks, timed turns and interruptions |
 | A single mixed recording | [WhisperX transcription][whisperx-transcribe] | Tentative speaker turns for participants to check |
+| A recording approved for processing by Google | [Gemini Transcribe][gemini-api-dev] | A verbatim transcript with word timestamps and optional speaker labels |
 | A folder of results and a draft | [Provenance][rseng-provenance] and [paper–code review][review-paper-code] | The source version behind each result and a list of mismatches |
 | A manuscript with citations | [Citation verification][citation-verification] and [critical thinking][scientific-critical-thinking] | Two separate answers: does the paper exist, and does it support this claim? |
 | An approved report | [Reproducibility][rseng-reproducibility] and [availability statement][reproducibility-statement] | What a reader can actually rerun or obtain |
@@ -24,6 +25,7 @@ A local transcription engine does **not** make a hosted agent private. Agree sep
 - [**openai-whisper**][openai-whisper] (openclaw) — One person thinking aloud. OpenClaw’s short guide to the local Whisper CLI. Install Whisper and FFmpeg, get the model first and choose a timed output rather than plain text.
 - [**transcription-skill**][transcription-skill] (kajisho5) — One synchronized file per participant. Use a local engine such as faster-whisper with `--per-channel` and `--channel-name` for each track. Keep the structured transcript, including overlaps. Use offline mode after staging the model.
 - [**whisperx-transcribe**][whisperx-transcribe] (abubakarsiddik31) — One mixed recording. Produces a timestamped Markdown reading copy from WhisperX. Speaker separation is optional and needs additional model access. Verify every attribution that affects a decision.
+- [**Gemini Transcribe**][gemini-api-dev] (Google’s `gemini-api-dev` skill) — For recorded discussions, use [verbatim mode][gemini-transcribe] with word timestamps. Smart mode can edit speech and omits timing and speaker labels. For speaker labels, split longer recordings into segments of 15 minutes or less, preserve the original time offsets and recheck speakers across segments. Get permission to upload and check [Google’s data terms][gemini-terms] first.
 - [**ffmpeg-skill**][ffmpeg-skill] (kajisho5) — Prepare a working copy or investigate drift using local FFmpeg tools. Keep the original clock: independently cutting silence from tracks breaks turn order.
 - [**speech-to-text**][speech-to-text] (elevenlabs) — Hosted alternative from ElevenLabs. Needs an API key and permission to upload. Choose multichannel for isolated channels or diarization for a mix. Check current service limits and charges first.
 - [**transcript-fixer**][transcript-fixer] (daymade) — Flag possible recognition errors in names and technical terms. It uses the agent by default. Keep the source wording and review a diff before accepting changes.
@@ -102,6 +104,9 @@ For a deeper search, browse the [K-Dense scientific collection](https://github.c
 [openai-whisper]: https://github.com/openclaw/openclaw/blob/0edde2b7fe605c81f7ba08359ec3d629d8aa3aeb/skills/openai-whisper/SKILL.md
 [transcription-skill]: https://github.com/kajisho5/transcription-skill/blob/521f577de9cc30c040412e97f36ad55feba4d070/SKILL.md
 [whisperx-transcribe]: https://github.com/abubakarsiddik31/whisperx-transcribe/blob/118a1ac825c314d1c3859b033f177f8821c45585/SKILL.md
+[gemini-api-dev]: https://github.com/google-gemini/gemini-skills/blob/a57b3f3be71379f7f64743a8b3a8a2ff69dfa204/skills/gemini-api-dev/SKILL.md#audio-transcription-gemini-transcribe-1
+[gemini-transcribe]: https://aistudio.google.com/docs/transcribe
+[gemini-terms]: https://aistudio.google.com/docs/terms
 [ffmpeg-skill]: https://github.com/kajisho5/ffmpeg-skill/blob/041d3f3a8ef97c76a248ea68db72eff2271f3cf9/SKILL.md
 [speech-to-text]: https://github.com/elevenlabs/skills/blob/19f67eb4da5a6f66466f2f57baf01909d137241f/speech-to-text/SKILL.md
 [transcript-fixer]: https://github.com/daymade/claude-code-skills/blob/3f061369e9451dd6f4b0ceb83e38836391b2786c/daymade-audio/transcript-fixer/SKILL.md
