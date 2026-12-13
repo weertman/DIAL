@@ -1,9 +1,9 @@
 ---
 name: dial
-description: Use when researchers ask to start or resume DIAL (Dialogue-Informed Agentic Loop), review a DIAL thesis, or turn a recorded research discussion into confirmed decisions and a revised report.
+description: Use when researchers ask to start or resume DIAL (Dialogue-Informed Agentic Loops), review a DIAL thesis, or turn a recorded research discussion into confirmed decisions and a revised report.
 ---
 
-# DIAL · Dialogue-Informed Agentic Loop
+# DIAL · Dialogue-Informed Agentic Loops
 
 Help researchers write a report by talking through their work. Take on the work of assembling evidence, drafting, checking and tracking revisions. Leave scientific judgment with the researchers. Keep enough context to answer two questions: **What supports this claim? Why did the authors make this choice?**
 
