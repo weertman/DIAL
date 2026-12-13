@@ -1,12 +1,10 @@
-# DIAL · Dialogue-Informed Agentic Loop
+# ![DIAL · Dialogue-Informed Agentic Loop. Five stages: Manifest, Thesis, Scope, Report and Release. Thesis and Report repeat until approved.](DIAL_BANNER.jpeg)
 
 **Write a research report by talking through the work.** You read, question the evidence and decide what the report should say. AI agents assemble the research record, draft the text, check it against the sources and carry your decisions into the next version.
 
 DIAL has two aims: **reduce the work of writing without giving up scientific rigor**, and **help readers reproduce results and understand why the authors reported them**. You choose how much of that record to share.
 
 [Try the skill](#get-started) · [Follow a worked example](docs/example.md) · [Read the agent instructions](SKILL.md)
-
-![Two loops. First, the lead reviews and corrects the thesis until it is ready for discussion. Then researchers discuss the evidence and confirm decisions as agents draft, check and revise the report.](docs/two-loops.svg)
 
 ## What a conversation changes
 
@@ -23,6 +21,8 @@ The researchers agree to show search effort, then ask for hourly rates during re
 A reader can check the calculation against the field log. A decision note explains why the authors stopped short of a claim about abundance. The conversation itself can stay private. [Follow this fictional example from source to release →](docs/example.md)
 
 ## How a project runs
+
+![Two loops. First, the lead reviews and corrects the thesis until it is ready for discussion. Then researchers discuss the evidence and confirm decisions as agents draft, check and revise the report.](docs/two-loops.svg)
 
 1. **[Manifest](docs/1-manifest.md).** Agree on what the agent may read, which sources count, who confirms decisions and what you intend to share.
 2. **[Thesis](docs/2-thesis.md).** The agent writes a broad account of the project, including dead ends, contradictory results and open questions. The person running DIAL corrects missing context with the agent until they approve a version for discussion. This is a research record, not a degree thesis. No meeting is needed for these corrections.
