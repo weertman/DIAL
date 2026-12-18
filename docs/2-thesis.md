@@ -4,8 +4,8 @@
 
 ## Revise with the lead
 
-1. **Assemble.** Cover each included analysis or body of evidence. Describe what was done, what was found, where to check it and what remains uncertain. Include controls, negative results, competing explanations and abandoned approaches unless excluded. Put detail in appendices. Flag missing context instead of filling it in.
-2. **Check.** Link results to specific sources and versions. Distinguish values read from outputs from those independently reproduced. Rerun only authorized analyses without altering the originals. Run the [critics](critics.md). End with the gaps and questions that remain, most consequential first.
+1. **Assemble.** Open with the summary described in the [visuals guide](visuals.md); show any trade-offs without choosing among them. Cover each included analysis or body of evidence. Describe what was done, what was found, where to check it and what remains uncertain. Include controls, negative results, competing explanations and abandoned approaches unless excluded. Lead each body of evidence with a figure and put detail in appendices. Flag missing context instead of filling it in.
+2. **Check.** Link results to specific sources and versions. Distinguish values read from outputs from those independently reproduced. Rerun only authorized analyses without altering the originals. Run the [critics](critics.md). End with the gaps and questions that remain, most consequential first, and make the summary's open decisions match that list.
 3. **Hand over.** Give the lead the checked version and ask: **“What have I missed or misunderstood? Is this version accurate and complete enough to guide the discussion?”** Stop. The lead can respond in writing, by talking to the agent or by marking up the document. No formal meeting or transcript is needed here.
 4. **Revise.** Record material corrections and why they were made. If new sources surface, update and confirm the manifest. Save the next version, recheck it, show what changed and ask again. A correction request is not approval of the unseen revision.
 
