@@ -18,7 +18,7 @@ In a report, the confirmed scope says where the summary goes. If the venue sets 
 
 ## Explain what differs
 
-Before comparing methods, introduce each with a descriptive name and one sentence on how it works (Mayer 2023). When methods run in stages, draw them in one diagram with the same stages in the same order, stacked so matching stages line up, one above the other for left-to-right pipelines (Matlen et al. 2020). Highlight the stages that differ (Mayer 2023). When options differ on a measure, show what causes the difference, such as the time each stage takes, if the sources hold it. Otherwise say that the cause is unknown, and if finding it needs a new analysis, list that analysis under Open decisions.
+Before comparing methods, introduce each with a descriptive name and one sentence on how it works (Mayer 2023). When methods run in stages, draw them in one diagram with the same stages in the same order, stacked so matching stages line up, one above the other for left-to-right pipelines (Matlen et al. 2020). Highlight the stages that differ (Mayer 2023). If one method has a figure showing how it works on an example, give every method compared with it the same figure, on the same example and in the same layout, or say in the caption why not. When options differ on a measure, show what causes the difference, such as the time each stage takes, if the sources hold it. Otherwise say that the cause is unknown, and if finding it needs a new analysis, list that analysis under Open decisions.
 
 ## Figures, then tables, then prose
 
