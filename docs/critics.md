@@ -5,9 +5,9 @@ Before handing over a thesis or report, ask reviewers who did not see the drafti
 ## What to check
 
 - **Evidence.** Trace numbers, quotations, references, figures and tables to the actual source version. Check the surrounding claim: units, denominator, population, comparison, direction and uncertainty. Mark what could not be verified.
-- **Coverage and decisions.** Does the thesis cover the manifest, including counterevidence? Does the report reflect the confirmed scope and decisions? Have exclusions or new analyses changed the interpretation?
+- **Coverage and decisions.** Does the thesis cover the manifest, including counterevidence? Does the summary leave out a result or caveat that could change a decision it lists, or fail to point to the full list? Does the report reflect the confirmed scope and decisions? Have exclusions or new analyses changed the interpretation?
 - **Sceptical reader.** Identify unsupported inferences, missing alternatives, important omissions and overstated certainty.
-- **Clarity.** Inspect the rendered copy for legibility, complete captions, numbering and plain language.
+- **Legibility.** Run the three checks in the [visuals guide](visuals.md#check-it) on the rendered copy. The figure test and summary read need a separate reviewer who has not read the document.
 
 Add any check the project calls for.
 
