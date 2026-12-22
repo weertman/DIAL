@@ -30,7 +30,7 @@ A reader can check the calculation against the field log. A decision note explai
 4. **[Report](docs/4-report.md).** Read a checked draft and talk through it, citing lines, figures or sections. Confirm the agent's account of what you decided before it revises. Repeat until you approve the final report.
 5. **[Release](docs/5-release.md).** Prepare a separate package for each audience, or keep the work private. Review exactly what will be shared.
 
-Each thesis and report opens with a one-page summary of the takeaways, any trade-offs between approaches and the decisions still open, and leads each body of evidence with a figure. The [visuals guide](docs/visuals.md) defines that summary and gives research-based rules for figures and tables that critics check.
+Each thesis and report opens with one page: the takeaways, the trade-offs and why they arise, and the decisions still open. The [visuals guide](docs/visuals.md) covers that page and how to make figures and tables easy to read.
 
 People change their minds mid-conversation. The [discussion guide](docs/discussion.md) tells the agent how to handle withdrawn suggestions and unresolved disagreements. The [review guide](docs/critics.md) tells it when to stop: a factual contradiction must be resolved before release, even if the authors like the prose.
 
